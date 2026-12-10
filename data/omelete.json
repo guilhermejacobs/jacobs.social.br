@@ -44,6 +44,17 @@
   "scrollDone": true,
   "items": [
     {
+      "id": "om-filmes-criticas-duna-parte-3-critica",
+      "source": "omelete",
+      "title": "Duna: Parte 3 encarna o melhor e pior de Denis Villeneuve em conclusão de grande escala",
+      "description": "Crítica: Duna: Parte 3 encarna o melhor e pior de Denis Villeneuve em conclusão de grande escala",
+      "url": "https://www.omelete.com.br/filmes/criticas/duna-parte-3-critica",
+      "date": "2026-12-09T22:00:00.000Z",
+      "image": "https://cdn.ome.lt/2tyuS6lFNOxwwWwEpadHpGn5sGk=/1200x630/smart/filters:format(webp)/extras/conteudos/duna-parte-3_kM1Ua8x.jpg",
+      "section": "Filmes",
+      "type": "review"
+    },
+    {
       "id": "om-ccxp-ccxp26-cruchyroll-revela-novos-trailers-de-tenkaichi-nova-temporada-de-spy-x-family-e-mais",
       "source": "omelete",
       "title": "CCXP26: Crunchyroll revela novos trailers de Tenkaichi, nova temporada de Spy x Family e mais",
