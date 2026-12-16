@@ -45,6 +45,39 @@
   "scrollDone": true,
   "items": [
     {
+      "id": "om-filmes-duna-parte-3-entenda-a-decisao-de-paul-atreides-no-final-da-historia",
+      "source": "omelete",
+      "title": "Duna: Parte 3 | Entenda a decisão de Paul Atreides no final da história",
+      "description": "Duna: Parte 3 | Entenda a decisão de Paul Atreides no final da história",
+      "url": "https://www.omelete.com.br/filmes/duna-parte-3-entenda-a-decisao-de-paul-atreides-no-final-da-historia",
+      "date": "2026-12-15T21:00:00.000Z",
+      "image": "https://cdn.ome.lt/o1DbacCf2diJXwwn7tF61BVE3E0=/1200x630/smart/filters:format(webp)/extras/conteudos/image_Dj0BgLz.png",
+      "section": "Filmes",
+      "type": "article"
+    },
+    {
+      "id": "om-filmes-duna-parte-4-vai-acontecer-saiba-se-duna-parte-3-deixa-espaco-para-uma-continuacao",
+      "source": "omelete",
+      "title": "Duna: Parte 4 vai acontecer? Saiba se Duna: Parte 3 deixa espaço para uma continuação",
+      "description": "Duna: Parte 4 vai acontecer? Saiba se Duna: Parte 3 deixa espaço para uma continuação",
+      "url": "https://www.omelete.com.br/filmes/duna-parte-4-vai-acontecer-saiba-se-duna-parte-3-deixa-espaco-para-uma-continuacao",
+      "date": "2026-12-15T20:30:00.000Z",
+      "image": "https://cdn.ome.lt/cnvigcUAi8am9-QBnRbUJIuPpr4=/1200x630/smart/filters:format(webp)/extras/conteudos/image_IwFnOly.png",
+      "section": "Filmes",
+      "type": "article"
+    },
+    {
+      "id": "om-filmes-duna-parte-3-4-principais-diferencas-entre-o-filme-e-o-livro-messias-de-duna",
+      "source": "omelete",
+      "title": "Duna: Parte 3 | 4 principais diferenças entre o filme e o livro Messias de Duna",
+      "description": "Duna: Parte 3 | 4 diferenças entre o filme e o livro",
+      "url": "https://www.omelete.com.br/filmes/duna-parte-3-4-principais-diferencas-entre-o-filme-e-o-livro-messias-de-duna",
+      "date": "2026-12-15T20:00:00.000Z",
+      "image": "https://cdn.ome.lt/TDhpTi-urM-mt9kOg4WBsSj2j1k=/1200x630/smart/filters:format(webp)/extras/conteudos/image_i0CM2WI.png",
+      "section": "Filmes",
+      "type": "list"
+    },
+    {
       "id": "om-filmes-criticas-duna-parte-3-critica",
       "source": "omelete",
       "title": "Duna: Parte 3 encarna o melhor e pior de Denis Villeneuve em conclusão de grande escala",
