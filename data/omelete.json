@@ -42,12 +42,24 @@
     "https://www.omelete.com.br/series-tv/harry-potter-e-a-pedra-filosofal-serie-ganha-trailer-com-quadribol-snape-e-mais",
     "https://www.omelete.com.br/filmes/vingadores-doutor-destino-tem-maior-pre-estreia-da-historia-da-bilheteria-dos-eua",
     "https://www.omelete.com.br/filmes/primetime-estreia-do-filme-de-robert-pattinson-no-brasil-e-adiada-para-2027-saiba-nova-previsao",
-    "https://www.omelete.com.br/filmes/primetime-filme-com-robert-pattinson-confirma-estreia-no-brasil-ainda-em-2026"
+    "https://www.omelete.com.br/filmes/primetime-filme-com-robert-pattinson-confirma-estreia-no-brasil-ainda-em-2026",
+    "https://www.omelete.com.br/filmes/vingadores-guerras-secretas-marvel-revela-deus-imperador-destino-em-live-oficial"
   ],
   "pending": [],
   "cursor": 1401764400,
   "scrollDone": true,
   "items": [
+    {
+      "id": "om-filmes-vingadores-guerras-secretas-explicado-historia-quadrinhos-filme",
+      "source": "omelete",
+      "title": "Vingadores: Guerras Secretas | Entenda como será a continuação de Doutor Destino nos cinemas",
+      "description": "Entenda o que vai acontecer em Vingadores: Guerras Secretas: a história dos quadrinhos, o Mundo Bélico e o que Doutor Destino já deixou pronto para o filme",
+      "url": "https://www.omelete.com.br/filmes/vingadores-guerras-secretas-explicado-historia-quadrinhos-filme",
+      "date": "2026-12-28T18:56:35.000Z",
+      "image": "https://cdn.ome.lt/PEPhtLb54B-QqxuYwwrIwxCgLXU=/1200x630/smart/filters:format(webp)/extras/conteudos/Captura_de_Tela_2026-12-28_at_15.57.05.png",
+      "section": "Filmes",
+      "type": "article"
+    },
     {
       "id": "om-filmes-ousado-ou-covarde-o-final-de-vingadores-doutor-destino-e-a-cartada-final-da-marvel-nostalgica",
       "source": "omelete",
